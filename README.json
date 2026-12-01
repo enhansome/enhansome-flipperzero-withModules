@@ -18,7 +18,7 @@
             "open_issues": 18,
             "owner": "djsime1",
             "repo": "awesome-flipperzero",
-            "stars": 24784,
+            "stars": 24796,
             "topics": [
               "awesome",
               "awesome-list",
@@ -47,11 +47,11 @@
             "id": 490465859,
             "language": "C",
             "license": "GPL-3.0",
-            "last_commit": "2026-07-28T00:55:56Z",
+            "last_commit": "2026-11-30T06:53:18Z",
             "open_issues": 11,
             "owner": "UberGuidoZ",
             "repo": "Flipper",
-            "stars": 17895,
+            "stars": 17904,
             "topics": []
           },
           "first_seen": "2026-08-28T05:28:03.209Z"
@@ -72,7 +72,7 @@
             "open_issues": 66,
             "owner": "I-Am-Jakoby",
             "repo": "Flipper-Zero-BadUSB",
-            "stars": 7245,
+            "stars": 7249,
             "topics": [
               "badusb",
               "badusb-payloads",
@@ -117,10 +117,10 @@
             "language": null,
             "license": "CC0-1.0",
             "last_commit": "2026-04-12T06:08:36Z",
-            "open_issues": 2,
+            "open_issues": 3,
             "owner": "logickworkshop",
             "repo": "Flipper-IRDB",
-            "stars": 2586,
+            "stars": 2589,
             "topics": []
           },
           "first_seen": "2026-08-28T05:28:03.209Z"
@@ -158,11 +158,11 @@
             "id": 519912647,
             "language": "PowerShell",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-01T00:03:58Z",
+            "last_commit": "2026-12-01T00:03:54Z",
             "open_issues": 0,
             "owner": "FalsePhilosopher",
             "repo": "badusb",
-            "stars": 2057,
+            "stars": 2059,
             "topics": []
           },
           "first_seen": "2026-08-28T05:28:03.209Z"
@@ -183,7 +183,7 @@
             "open_issues": 3,
             "owner": "aleff-github",
             "repo": "my-flipper-shits",
-            "stars": 1924,
+            "stars": 1925,
             "topics": [
               "badusb",
               "badusb-payloads",
@@ -221,7 +221,7 @@
             "open_issues": 3,
             "owner": "aleff-github",
             "repo": "my-flipper-shits",
-            "stars": 1924,
+            "stars": 1925,
             "topics": [
               "badusb",
               "badusb-payloads",
@@ -259,7 +259,7 @@
             "open_issues": 0,
             "owner": "wetox-team",
             "repo": "flipperzero-goodies",
-            "stars": 1440,
+            "stars": 1441,
             "topics": []
           },
           "first_seen": "2026-08-28T05:28:03.209Z"
@@ -421,7 +421,7 @@
             "open_issues": 3,
             "owner": "bad-antics",
             "repo": "nullsec-flipper-suite",
-            "stars": 97,
+            "stars": 99,
             "topics": [
               "badusb",
               "flipper-zero",
@@ -453,11 +453,11 @@
             "id": 490465859,
             "language": "C",
             "license": "GPL-3.0",
-            "last_commit": "2026-07-28T00:55:56Z",
+            "last_commit": "2026-11-30T06:53:18Z",
             "open_issues": 11,
             "owner": "UberGuidoZ",
             "repo": "Flipper",
-            "stars": 17895,
+            "stars": 17904,
             "topics": []
           },
           "first_seen": "2026-08-28T05:28:03.209Z"
@@ -1168,7 +1168,7 @@
             "open_issues": 41,
             "owner": "DarkFlippers",
             "repo": "unleashed-firmware",
-            "stars": 22902,
+            "stars": 22912,
             "topics": [
               "alternative-firmware",
               "cfw",
@@ -1202,11 +1202,11 @@
             "id": 492005030,
             "language": "C",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-29T07:12:58Z",
+            "last_commit": "2026-11-30T07:50:33Z",
             "open_issues": 0,
             "owner": "RogueMaster",
             "repo": "flipperzero-firmware-wPlugins",
-            "stars": 6473,
+            "stars": 6481,
             "topics": [
               "armv7m",
               "ble",
@@ -1352,11 +1352,11 @@
             "id": 490465859,
             "language": "C",
             "license": "GPL-3.0",
-            "last_commit": "2026-07-28T00:55:56Z",
+            "last_commit": "2026-11-30T06:53:18Z",
             "open_issues": 11,
             "owner": "UberGuidoZ",
             "repo": "Flipper",
-            "stars": 17895,
+            "stars": 17904,
             "topics": []
           },
           "first_seen": "2026-08-28T05:28:03.209Z"
@@ -1683,7 +1683,7 @@
             "open_issues": 5,
             "owner": "DrB0rk",
             "repo": "Flipper-Zero-Boards",
-            "stars": 584,
+            "stars": 583,
             "topics": []
           },
           "first_seen": "2026-08-28T05:28:03.209Z"
@@ -1902,10 +1902,10 @@
             "language": "C++",
             "license": null,
             "last_commit": "2026-11-21T03:13:40Z",
-            "open_issues": 206,
+            "open_issues": 204,
             "owner": "justcallmekoko",
             "repo": "ESP32Marauder",
-            "stars": 13280,
+            "stars": 13298,
             "topics": [
               "arduino",
               "beacon",
@@ -1995,7 +1995,7 @@
             "open_issues": 28,
             "owner": "flipperzero-rs",
             "repo": "flipperzero-rs",
-            "stars": 700,
+            "stars": 701,
             "topics": [
               "embedded",
               "flipperzero",
@@ -2042,7 +2042,7 @@
             "open_issues": 3,
             "owner": "jon4hz",
             "repo": "fztea",
-            "stars": 405,
+            "stars": 406,
             "topics": [
               "bubbletea",
               "flipper",
@@ -2107,7 +2107,7 @@
             "open_issues": 4,
             "owner": "0xz00n",
             "repo": "FlipMiibo",
-            "stars": 249,
+            "stars": 250,
             "topics": []
           },
           "first_seen": "2026-08-28T05:28:03.209Z"
@@ -2382,7 +2382,7 @@
             "open_issues": 18,
             "owner": "djsime1",
             "repo": "awesome-flipperzero",
-            "stars": 24784,
+            "stars": 24796,
             "topics": [
               "awesome",
               "awesome-list",
@@ -2404,11 +2404,11 @@
             "id": 490465859,
             "language": "C",
             "license": "GPL-3.0",
-            "last_commit": "2026-07-28T00:55:56Z",
+            "last_commit": "2026-11-30T06:53:18Z",
             "open_issues": 11,
             "owner": "UberGuidoZ",
             "repo": "Flipper",
-            "stars": 17895,
+            "stars": 17904,
             "topics": []
           },
           "first_seen": "2026-08-28T05:28:03.209Z"
@@ -2425,11 +2425,11 @@
             "id": 490465859,
             "language": "C",
             "license": "GPL-3.0",
-            "last_commit": "2026-07-28T00:55:56Z",
+            "last_commit": "2026-11-30T06:53:18Z",
             "open_issues": 11,
             "owner": "UberGuidoZ",
             "repo": "Flipper",
-            "stars": 17895,
+            "stars": 17904,
             "topics": []
           },
           "first_seen": "2026-08-28T05:28:03.209Z"
@@ -2447,10 +2447,10 @@
             "language": "C++",
             "license": null,
             "last_commit": "2026-11-21T03:13:40Z",
-            "open_issues": 206,
+            "open_issues": 204,
             "owner": "justcallmekoko",
             "repo": "ESP32Marauder",
-            "stars": 13280,
+            "stars": 13298,
             "topics": [
               "arduino",
               "beacon",
@@ -2502,7 +2502,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T02:45:22.703Z",
+    "last_updated": "2026-12-01T09:58:35.575Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of awesome resources & modules for the Flipper Zero device. Best used with Rogue Master Flipper Zero Custom Firmware.",
@@ -2514,7 +2514,7 @@
       "open_issues": 3,
       "owner": "RogueMaster",
       "repo": "awesome-flipperzero-withModules",
-      "stars": 2063,
+      "stars": 2064,
       "topics": [
         "flipper",
         "flipper-zero",
